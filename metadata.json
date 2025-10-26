@@ -1,0 +1,5 @@
+{
+  "name": "Gemini Image Magic",
+  "description": "Edit your images with simple text prompts using the power of Gemini. Add filters, remove objects, and transform your photos effortlessly.",
+  "requestFramePermissions": []
+}
